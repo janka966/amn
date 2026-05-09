@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Queen Hiyaam 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff4d6d;
+            --gold: #ffb703;
+            --dark-pink: #c9184a;
+            --bg-dark: #0a0e17; 
+        }
+
+        body {
+            margin: 0; padding: 0;
+            background: radial-gradient(circle, #1a0505, #000000);
+            color: white; font-family: 'Poppins', sans-serif;
+            overflow-x: hidden; text-align: center;
+        }
+
+        .queen-name {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(3.5rem, 10vw, 5.5rem);
+            color: var(--gold); text-shadow: 0 0 20px var(--primary-color);
+            margin: 10px 0; animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+
+        .container { padding: 40px 15px; }
+        #countdown {
+            background: rgba(255, 255, 255, 0.1); display: inline-flex;
+            gap: 20px; padding: 20px; border-radius: 15px; margin-top: 20px;
+            border: 1px solid var(--gold);
+        }
+        .time-box { font-size: 1.5rem; color: var(--gold); }
+        .time-box span { display: block; font-size: 0.8rem; color: white; }
+
+        .gallery {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px; max-width: 1100px; margin: 40px auto;
+        }
+        .photo-frame {
+            background: white; padding: 10px; border-radius: 5px;
+            transform: rotate(-2deg); transition: 0.4s; box-shadow: 0 15px 25px rgba(0,0,0,0.7);
+        }
+        .photo-frame:nth-child(even) { transform: rotate(2deg); }
+        .photo-frame img { width: 100%; height: 250px; object-fit: cover; }
+
+        .message-box {
+            background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(15px);
+            max-width: 850px; margin: 60px auto; padding: 45px;
+            border-radius: 50px 0 50px 0; border-left: 5px solid var(--primary-color);
+            border-right: 5px solid var(--gold); line-height: 1.9; font-size: 1.25rem;
+        }
+
+        .cake-container { display: none; margin: 50px auto; cursor: pointer; }
+        .cake-icon { font-size: 100px; filter: drop-shadow(0 0 15px var(--gold)); }
+
+        .gift-btn {
+            display: none; background: linear-gradient(45deg, var(--primary-color), var(--gold));
+            border: none; padding: 18px 45px; color: white; font-size: 1.5rem;
+            border-radius: 50px; cursor: pointer; box-shadow: 0 0 20px var(--primary-color);
+            margin: 30px 0; font-weight: bold;
+        }
+
+        #surprise-section { display: none; animation: fadeIn 2s; padding-bottom: 50px; }
+
+        .special-gift-container {
+            background-color: var(--bg-dark);
+            max-width: 450px;
+            margin: 50px auto;
+            padding: 40px 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+            position: relative;
+            text-align: center;
+        }
+
+        .trophy-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 10px rgba(255, 183, 3, 0.5));
+        }
+
+        .winner-name {
+            font-size: 2.5rem;
+            color: var(--gold);
+            font-family: 'Great Vibes', cursive;
+            margin-bottom: 30px;
+        }
+
+        .profile-circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--gold);
+            overflow: hidden;
+            margin: 0 auto 40px auto;
+            box-shadow: 0 0 20px rgba(255, 183, 3, 0.3);
+        }
+
+        .profile-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .message-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: left;
+            line-height: 1.7;
+            font-size: 1.05rem;
+            border: 1px solid rgba(255, 183, 3, 0.1);
+        }
+
+        .message-card h3 {
+            color: var(--gold);
+            font-size: 1.3rem;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .message-card p {
+            margin-bottom: 15px;
+            color: #e0e0e0;
+        }
+
+        .message-card strong {
+            color: white;
+            font-weight: 600;
+        }
+
+        .flower-bearer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 30px 0;
+            font-size: 80px;
+            animation: bounceUpDown 2s infinite ease-in-out;
+        }
+
+        .flower-bearer span {
+            font-size: 50px;
+            margin-top: -40px;
+            margin-left: 50px;
+        }
+
+        @keyframes bounceUpDown {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        .heart { position: fixed; top: -10%; font-size: 24px; animation: fall linear forwards; z-index: 999; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity: 0; } }
+    </style>
+</head>
+<body onclick="startAll()">
+
+    <video id="bgMusic" loop style="display:none;">
+        <source src="hhh.mp4" type="video/mp4">
+    </video>
+
+    <div class="container">
+        <h1 class="queen-name">Happy Birthday Amina 👑</h1>
+
+        <div id="initial-content">
+            <div id="countdown">
+                <div class="time-box"><div id="days">00</div><span>Days</span></div>
+                <div class="time-box"><div id="hours">00</div><span>Hours</span></div>
+                <div class="time-box"><div id="mins">00</div><span>Mins</span></div>
+                <div class="time-box"><div id="secs">00</div><span>Secs</span></div>
+            </div>
+
+            <div class="gallery">
+                <div class="photo-frame"><img src="WhatsApp Image 2026-04-27 at 20.31.23.jpeg"><p style="color:black">Gorgeous</p></div>
+                <div class="photo-frame"><img src="4.jpeg"><p style="color:black">Best Friend</p></div>
+                <div class="photo-frame"><img src="2.jpeg"><p style="color:black">Golden Heart</p></div>
+                <div class="photo-frame"><img src="1.jpeg"><p style="color:black">shining</p></div>
+            </div>
+
+            <div class="message-box">
+                <h2 style="color: var(--gold); font-family: 'Great Vibes'; font-size: 2.5rem;">Happy Birthday: 12/02/2026</h2>
+                <p>
+                   Happy Birthday, my dear Amina 🥳🫶<br><br>
+Today is such a special day because it’s the day the world got a little brighter with your presence. I wish you a year filled with endless joy, success, and all the beautiful things you deserve. <br><br>
+Honestly, this year feels different for me because it’s the first time I get to be right here by your side to see that beautiful smile of yours in person. Last year I had to send my wishes from afar, but today, I’m so lucky to celebrate this moment with you. <br><br>
+Have the best birthday ever, my amazing friend ❤️ May this year bring you nothing but blessings and happiness. I’m so grateful for our friendship and all the memories we’ve made. <br><br>
+Cheers to you, Hiyaam! 🫀💞
+                </p>
+            </div>
+        </div>
+
+        <div class="cake-container" id="cakeSection" onclick="blowCandle()">
+            <div class="cake-icon">🎂</div>
+            <p style="color: var(--gold); font-weight: bold;">Tap the cake to blow out the candles! ✨</p>
+        </div>
+
+        <button class="gift-btn" id="giftBtn" onclick="showSurprise()">🎁 Open Your Surprise Amina</button>
+
+        <div id="surprise-section">
+            
+            <div class="special-gift-container">
+                <div class="trophy-icon">🏆</div>
+                <h2 class="winner-name">Amina dherey</h2>
+                
+                <div class="profile-circle">
+                    <img src="WhatsApp Image 2026-04-27 at 20.31.23.jpeg" alt="Hiyaam">
+                </div>
+
+                <div class="message-card">
+                    <h3><span>🤍</span> A Special Message</h3>
+                    <p><strong>Hey amina</strong></p>
+                    <p>You actually made it to the very end — I knew you had the <strong>patience</strong> and the <strong>heart</strong> to see this through! 💪✨</p>
+                    <p>Finishing this wasn't just a game; it shows the kind of person you are. You’re a <strong>winner</strong> in everything you do, and you have this amazing way of making everyone around you feel special. 🏅</p>
+                </div>
+            </div>
+
+            <div class="flower-bearer">
+                🧸 <span>🌹</span>
+                <p style="font-size: 1.2rem; color: var(--gold); font-family: 'Poppins'; margin-top: 10px;">A little flower for a great friend</p>
+            </div>
+
+            <p style="font-size: 1.4rem; color: #ffb3c1; font-style: italic; margin-top: 20px;">"Happy Birthday, Hiyaam ❤️"</p>
+        </div>
+    </div>
+
+    <script>
+        function startAll() {
+            const music = document.getElementById("bgMusic");
+            music.play().catch(error => console.log("Music play blocked"));
+        }
+
+        const targetDate = new Date("may 15, 2026 00:00:00").getTime();
+
+        const timer = setInterval(() => {
+            const now = new Date().getTime();
+            const diff = targetDate - now;
+
+            if (diff <= 0) {
+                clearInterval(timer);
+                document.getElementById("initial-content").style.display = "none";
+                document.getElementById("cakeSection").style.display = "block";
+            } else {
+                document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
+                document.getElementById("hours").innerText = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
+                document.getElementById("mins").innerText = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
+                document.getElementById("secs").innerText = Math.floor((diff % (1000 * 60)) / 1000).toString().padStart(2, '0');
+            }
+        }, 1000);
+
+        function blowCandle() {
+            document.getElementById("cakeSection").style.display = "none";
+            document.getElementById("giftBtn").style.display = "inline-block";
+        }
+
+        function showSurprise() {
+            document.getElementById("giftBtn").style.display = "none";
+            document.getElementById("surprise-section").style.display = "block";
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = ["❤️", "💖", "✨", "👑"][Math.floor(Math.random() * 4)];
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = Math.random() * 3 + 2 + "s";
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+        setInterval(createHeart, 400);
+    </script>
+</body>
+</html>
